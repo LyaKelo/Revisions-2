@@ -1,0 +1,23 @@
+.l-card {
+  border-radius: 20px;
+  border: 1px solid var(--gray-500, #928c8c);
+  background: var(--white, #fff);
+  margin: 5%;
+  display: flex;
+  width: 800px;
+
+  @media (max-width: 700px) {
+    width: 400px;
+    flex-direction: column;
+  }
+}
+
+.l-info {
+  display: flex;
+  padding: 20px 12px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  flex: 1 0 0;
+  align-self: stretch;
+}

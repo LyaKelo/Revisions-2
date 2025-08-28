@@ -1,0 +1,35 @@
+body {
+  font-family: karla;
+}
+
+.info-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  align-self: stretch;
+}
+
+.info-reading-time {
+  color: var(--gray-500, #928c8c);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.info-title {
+  color: var(--gray-900, #161a1c);
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 32px; /* 100% */
+}
+
+.info-title:hover {
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: 10.5%; /* 3.36px */
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+}
